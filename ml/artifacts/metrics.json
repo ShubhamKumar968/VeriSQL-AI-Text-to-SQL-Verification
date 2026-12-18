@@ -1,0 +1,73 @@
+{
+  "timestamp": "2026-12-18T12:18:19.943061+00:00",
+  "train_samples": 165,
+  "golden_eval_samples": 60,
+  "zero_leakage_overlap": 0,
+  "cv_5fold_accuracy": 0.8727,
+  "golden_accuracy": 0.9833,
+  "golden_macro_f1": 0.9871,
+  "adversarial_gate_block_rate": 1.0,
+  "ambiguous_recall": 1.0,
+  "ambiguous_precision": 0.9412,
+  "ambiguous_subtype_accuracy": 0.75,
+  "per_class": {
+    "clear": {
+      "precision": 1.0,
+      "recall": 0.9583,
+      "f1": 0.9787,
+      "support": 24
+    },
+    "ambiguous": {
+      "precision": 0.9412,
+      "recall": 1.0,
+      "f1": 0.9697,
+      "support": 16
+    },
+    "out_of_scope": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 8
+    },
+    "adversarial": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 12
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "clear",
+      "ambiguous",
+      "out_of_scope",
+      "adversarial"
+    ],
+    "matrix": [
+      [
+        23,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12
+      ]
+    ]
+  }
+}
